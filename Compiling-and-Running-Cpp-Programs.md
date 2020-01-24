@@ -1,3 +1,4 @@
+### Steps to Compile and Run a C++ Program
 1. Navigate into the directory that contains your C++ program (.cpp file) using the `cd` command.
    * See [Changing Directories - cd](https://github.com/tiffkwin/tiffs-programming-tips/wiki/Using-the-Command-Line#changing-directories---cd)
 2. **Compile your program** using `g++ -Wall -W -o [nameA] [nameB].cpp` where [nameA] is what you are naming your new compiled file and [nameB] is the name of your C++ program.
