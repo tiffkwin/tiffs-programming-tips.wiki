@@ -1,3 +1,5 @@
+Note: This will not work for Windows.
+
 ### Index
 1. [Viewing The Files In A Directory - ls](#viewing-the-files-in-a-directory---ls)
 2. [Changing Directories - cd](#changing-directories---cd)
