@@ -1,6 +1,6 @@
 ### Index
-1. Using NxMachine
-2. Using SSH
+1. [How to Use NxMachine](#how-to-use-nxmachine)
+2. [How to Use SSH](#how-to-use-ssh)
 
 ### Requirements
 1. If you are not using the on-campus network, make sure you have the Cisco AnyConnect VPN downloaded.
@@ -9,10 +9,10 @@
 ![VPN](https://github.com/tiffkwin/tiffs-programming-tips/blob/master/vpn.png)
 ![VPN Login](https://github.com/tiffkwin/tiffs-programming-tips/blob/master/vpnlogin.png)
 
-### Using NxMachine
+### How to Use NxMachine
 1. To be updated.
 
-### Using SSH
+### How to Use SSH
 1. Open your terminal.
 2. Type the command `ssh [yourpirateID]@xlogin.cs.ecu.edu`
 3. Enter your password when prompted. It probably won't look like you are typing anything, but you are. Just type your password in and then press enter.
