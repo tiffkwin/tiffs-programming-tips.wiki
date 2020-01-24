@@ -4,3 +4,4 @@ This guide is by no means an extensive list of things you need to know to be a C
 ### Index
 1. [Using the Command Line](https://github.com/tiffkwin/tiffs-programming-tips/wiki/Using-the-Command-Line)
 2. [Using the ECU Computer Science Server](https://github.com/tiffkwin/tiffs-programming-tips/wiki/Using-the-ECU-Computer-Science-Server)
+3. [Compiling and Running Cpp Programs](https://github.com/tiffkwin/tiffs-programming-tips/wiki/Compiling-and-Running-Cpp-Programs)
