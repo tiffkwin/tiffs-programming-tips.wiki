@@ -10,6 +10,7 @@
 ![VPN Login](https://github.com/tiffkwin/tiffs-programming-tips/blob/master/vpnlogin.png)
 
 ### Using NxMachine
+1. To be updated.
 
 ### Using SSH
 1. Open your terminal.
