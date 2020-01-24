@@ -4,10 +4,7 @@
 
 ### Requirements
 1. If you are not using the on-campus network, make sure you have the Cisco AnyConnect VPN downloaded.
-   * [Download and install the VPN here](https://ecu.teamdynamix.com/TDClient/1409/Portal/Requests/ServiceDet?ID=11945)
-2. Use the VPN to connect to piratesvpn.ecu.edu using your PirateID and associated password.
-![VPN](https://github.com/tiffkwin/tiffs-programming-tips/blob/master/vpn.png)
-![VPN Login](https://github.com/tiffkwin/tiffs-programming-tips/blob/master/vpnlogin.png)
+   * [Installing the VPN]()
 
 ### How to Use NxMachine
 1. To be updated.
