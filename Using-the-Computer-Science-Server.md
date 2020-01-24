@@ -22,4 +22,4 @@
 
     ![SSH Successful Login](https://github.com/tiffkwin/tiffs-programming-tips/blob/master/sshloggedin.png)
 5. You are now accessing the terminal of your account on the ECU CS server. You should now be able to navigate your file system and perform other functions using the command line.
-   * See [Using the Terminal](https://github.com/tiffkwin/tiffs-programming-tips/wiki/Using-the-Terminal)
+   * See [Using the Command Line](https://github.com/tiffkwin/tiffs-programming-tips/wiki/Using-the-Command-Line)
