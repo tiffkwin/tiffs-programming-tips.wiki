@@ -7,5 +7,5 @@ These are some keyboard shortcuts that I find helpful and use a lot. Some are ed
 ### Delete all text in a line up to the cursor
 Mac: Command + Delete
 
-### Delete all text in a line up to the cursor
+### Select all text
 Mac: Command + A
