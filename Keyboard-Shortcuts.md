@@ -3,3 +3,9 @@ These are some keyboard shortcuts that I find helpful and use a lot. Some are ed
 ### Index
 1. Delete all text in a line up to the cursor.
 2. Select all text.
+
+### Delete all text in a line up to the cursor
+Mac: Command + Delete
+
+### Delete all text in a line up to the cursor
+Mac: Command + A
