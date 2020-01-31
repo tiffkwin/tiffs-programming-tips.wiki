@@ -3,6 +3,7 @@ These are some keyboard shortcuts that I find helpful and use a lot. Some are ed
 ### Index
 1. Delete all text in a line up to the cursor.
 2. Select all text.
+3. Comment out an entire line of text or all selected text.
 
 ### Delete all text in a line up to the cursor
 Mac: Command + Delete
@@ -10,7 +11,7 @@ Mac: Command + Delete
 ### Select all text
 Mac: Command + A
 
-### Comment out an entire line of text or all selected text.
+### Comment out an entire line of text or all selected text
 Mac: Command + /
 
 
