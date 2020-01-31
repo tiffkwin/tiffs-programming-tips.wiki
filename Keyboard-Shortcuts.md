@@ -9,3 +9,8 @@ Mac: Command + Delete
 
 ### Select all text
 Mac: Command + A
+
+### Comment out an entire line of text.
+Mac: Command + /
+
+
